@@ -56,7 +56,7 @@ streamlit run app.py
 
 ## 👥 Team
 - [Yash Nikam](https://github.com/yashnikam17)
-- [Anuj Wavhal](https://github.com/anujwavhal2157)
+- [Anuj Wavhal](https://github.com/anujwavhal2157-crypto)
 
 ## 📝 Note
 Data used in this project is simulated for demo purposes.
