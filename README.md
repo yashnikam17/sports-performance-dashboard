@@ -25,7 +25,7 @@ Python, Pandas, NumPy, Plotly, Streamlit
 
 ## 📁 Project Deliverables
 - 📄 [Project Report (PDF)](deliverables/Sports_Performance_Analytics_Dashboard_Report.pdf)
-- 📊 [Presentation (PPT)](deliverables/Sports_Performance_Analytics_Dashboard_Presentation.pptx?raw=true)
+- 📊 [Presentation (PDF)](deliverables/Sports_Performance_Analytics_Dashboard_Presentation_Blue.pdf)
 
 ## 📂 Project Structure
 ```
