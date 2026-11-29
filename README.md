@@ -64,3 +64,6 @@ Data used in this project is simulated for demo purposes.
 
 
 """py -m streamlit run app.py"""
+"""git add README.md
+git commit -m 
+git push origin main"""
