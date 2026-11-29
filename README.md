@@ -11,6 +11,7 @@ An interactive dashboard that analyses cricket player performance using Python, 
 ![Top Run Scorers](deliverables/top_run_scorers.png)
 ![Top Wicket Takers](deliverables/top_wicket_takers.png)
 ![Strike Rate vs Average](deliverables/strike_vs_average.png)
+![Dashboard Interface](deliverables/Screenshot 2026-11-29 223613.png)
 
 ## ✨ Features
 - Player-wise runs, wickets, strike rate, batting average and economy
